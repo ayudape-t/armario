@@ -194,6 +194,61 @@ pre{background:var(--pan);border-radius:12px;padding:12px 14px;overflow-x:auto;f
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-size:15px;z-index:9;max-width:calc(100vw - 32px)}
 .pod{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);padding:10px max(4vw,16px);display:flex;gap:12px;align-items:center;justify-content:space-between;z-index:8;font-size:15px}
 .pod .btn{background:var(--bg);color:var(--ink)}
+.run{max-width:800px;margin:0 auto}
+.runbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.typed{display:block;width:100%;margin-top:10px}
+.today{display:grid;gap:30px;max-width:980px}
+.hero{background:var(--cs);border-radius:18px;padding:20px clamp(16px,3vw,28px)}
+
+.hero h2{font-size:clamp(28px,3.6vw,40px);margin:4px 0 8px}
+.hero p{margin:0 0 4px;max-width:70ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:10px}
+.kpis div{background:var(--bg);border-radius:12px;padding:10px 12px}
+.kpis small{display:block;color:var(--mut);font-size:13px;font-weight:700}
+.kpis b{font:800 22px/1.25 Archivo,system-ui,sans-serif}
+.today h3{font-size:21px;margin-bottom:10px}
+.exams{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.exd{display:grid;gap:6px;border:1.5px solid var(--line);border-left:6px solid var(--k);border-radius:12px;padding:10px 12px}
+.exd span{font-weight:700;display:flex;gap:8px;align-items:center;font-size:15px;line-height:1.25}
+.exd .dot{flex:none;box-shadow:none}
+.exd small{color:var(--mut);font-weight:700;font-size:13px}
+.day{border-top:1px solid var(--line);padding:12px 0 6px}
+.day h4{margin:0 0 8px;font:800 16px/1.2 Archivo,system-ui,sans-serif}
+.task{display:grid;grid-template-columns:auto auto minmax(0,1fr);gap:10px;align-items:center;padding:3px 0}
+.chk{width:30px;height:30px;border-radius:8px;border:2px solid var(--mut);background:var(--bg);cursor:pointer;padding:0;display:grid;place-items:center;font-weight:800;font-size:16px;line-height:1;color:#fff}
+.chk.on{background:var(--ok);border-color:var(--ok)}
+.cchip{font-size:12px;font-weight:800;padding:3px 8px;border-radius:999px;background:var(--k);color:var(--ki)}
+.tlink{background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:color-mix(in srgb,var(--ink) 30%,transparent);text-underline-offset:3px;font-size:16px;line-height:1.35}
+.tlink:hover{text-decoration-color:var(--c)}
+.task.dn .tlink{color:var(--mut);text-decoration:line-through}
+.steps{padding-left:1.4em;margin:6px 0 12px;display:grid;gap:8px;max-width:75ch}
+textarea{font:17px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg);color:var(--ink);resize:vertical;min-height:170px}
+textarea:focus{border-color:var(--c);outline:none;box-shadow:0 0 0 3px var(--cs)}
+.pre{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--cs);border:2px dashed var(--c);border-radius:14px;padding:12px 16px;margin:12px 0}
+.pre div{flex:1 1 280px}
+.after{margin-top:24px;border-top:1px solid var(--line);padding-top:16px}
+.after h3{font-size:21px;margin-bottom:4px}
+.after p{margin:0}
+.kpts{display:grid;gap:8px;margin:12px 0}
+.kpt{display:flex;gap:12px;text-align:left;border:1.5px solid color-mix(in srgb,var(--no) 50%,var(--line));background:color-mix(in srgb,var(--no) 6%,var(--bg));border-radius:12px;padding:10px 14px;cursor:pointer;width:100%;font-size:16px;align-items:flex-start;line-height:1.45}
+.kpt .chk{flex:none;pointer-events:none;margin-top:1px;width:26px;height:26px}
+.kpt.on{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 7%,var(--bg))}
+.prev{margin-top:14px;background:var(--pan);border-radius:12px;padding:10px 14px}
+.prev summary{cursor:pointer;font-weight:700}
+.prev p{white-space:pre-wrap;margin:8px 0 0}
+.lead{font-size:19px;max-width:70ch;margin:0 0 16px}
+.meth{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.mcard{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.mcard h3{font-size:18px;margin:2px 0 6px}
+.mcard p{margin:6px 0 0;font-size:16px}
+.ev{display:inline-block;font-size:12px;font-weight:800;padding:3px 9px;border-radius:999px}
+.ev.a{background:color-mix(in srgb,var(--ok) 16%,var(--bg));color:var(--ok)}
+.ev.m{background:light-dark(#fdf0cc,#3a2f10);color:light-dark(#7a5300,#f5c04a)}
+.ev.b{background:color-mix(in srgb,var(--no) 13%,var(--bg));color:var(--no)}
+.src{font-size:14px;color:var(--mut)}
+.sheet h2.mt{margin-top:30px}
+.hbtn[aria-pressed=true]{background:var(--ci);color:var(--c);font-variant-numeric:tabular-nums}
+
 @media(prefers-reduced-motion:reduce){.card{transition:none}.mi.shake{animation:none}.top{transition:none}}
 </style>
 </head>
@@ -203,6 +258,7 @@ pre{background:var(--pan);border-radius:12px;padding:12px 14px;overflow-x:auto;f
     <div class="bar1">
       <span class="brand">Repaso final · UDH · 2026-II</span>
       <div class="hb">
+        <button class="hbtn" id="poBtn" data-a="pomo" aria-pressed="false"></button>
         <button class="hbtn" id="podBtn" data-a="podcast"></button>
         <details class="senses" id="senses"><summary class="hbtn">Tus 5 sentidos</summary></details>
       </div>
@@ -211,7 +267,8 @@ pre{background:var(--pan);border-radius:12px;padding:12px 14px;overflow-x:auto;f
       <div><h3>Vista</h3><p>Cada curso tiene su color. En Laboratorio ves árboles, grafos, colas y bucles moverse paso a paso.</p></div>
       <div><h3>Oído</h3><p>Botón Escuchar en cada tema, ficha y pregunta. “Escuchar curso” lee todo seguido para repasar caminando. En el ABB, el inorden suena como una escala que sube.</p></div>
       <div><h3>Tacto</h3><p>Volteas fichas, unes pares, armas árboles y colas con tus dedos. En el celular vibra al acertar o fallar.</p></div>
-      <div><h3>Olfato y gusto</h3><p>Cada tema trae un “ancla sensorial” con olores y sabores. Truco opcional: estudia cada curso con el mismo aroma o chicle y úsalo el día del examen; a algunas personas les ayuda a evocar.</p></div>
+      <div><h3>Olfato y gusto</h3><p>Cada tema trae un “ancla sensorial” con olores y sabores. Truco opcional: estudia cada curso con el mismo aroma o chicle y úsalo el día del examen; la investigación muestra un efecto real pero modesto.</p></div>
+      <div><h3>Lo que más pesa</h3><p>Los sentidos hacen el material más memorable para cualquiera (no existen los “estilos de aprendizaje”). Lo que más mejora tu nota es autoevaluarte y espaciar el repaso: mira Métodos.</p></div>
       <div class="sctl">
         <label><input type="checkbox" id="snd"> Sonidos</label>
         <label><input type="checkbox" id="vib"> Vibración</label>
@@ -547,24 +604,47 @@ q:[['Se atiende un turno: ¿qué pasa con él en el diseño integrador?',['Se bo
 
 /* ======================= APP ======================= */
 const ORDER=['tgs','fn','md','ed'];
-const MODES=[['learn','Aprender'],['cards','Fichas'],['quiz','Práctica'],['match','Unir'],['lab','Laboratorio'],['exam','Examen']];
+const MODES=[['today','Hoy'],['learn','Aprender'],['explain','Explicar'],['cards','Fichas'],['quiz','Práctica'],['match','Unir'],['lab','Laboratorio'],['exam','Examen'],['methods','Métodos']];
 const LABS={bst:'Árbol binario de búsqueda',graph:'Recorridos BFS y DFS',turnos:'Turnos: cola + pila',truth:'Tabla de verdad',euclid:'Euclides, módulo y César',count:'Conteo y palomar',loop:'Bucles causales',catwoe:'CATWOE y definición raíz',pe:'Punto de equilibrio y ROI'};
-const IC={spk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M19 5.5a9 9 0 0 1 0 13"/></svg>'};
+const LABFOR={'tgs.5':'catwoe','tgs.6':'catwoe','tgs.7':'loop','tgs.8':'loop','fn.8':'pe','md.0':'truth','md.1':'truth','md.8':'truth','md.3':'euclid','md.4':'euclid','md.5':'euclid','md.6':'count','md.7':'count','ed.0':'bst','ed.1':'bst','ed.2':'graph','ed.3':'graph','ed.4':'turnos','ed.5':'turnos','ed.6':'turnos'};
+const IC={spk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M19 5.5a9 9 0 0 1 0 13"/></svg>',clk:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>'};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=s=>esc(s).replace(/`([^`]+)`/g,'<code>$1</code>');
 const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const KEY='repaso-udh-2026-2';
-let S={c:'tgs',m:'learn',t:0,lab:{},box:{},qk:{},best:{},snd:true,vib:true,rate:1};
+let S={c:'tgs',m:'today',t:0,snd:true,vib:true,rate:1};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+['lab','box','due','qk','best','exam','lt','fx','pomo','done'].forEach(k=>{if(!S[k]||typeof S[k]!=='object'||Array.isArray(S[k]))S[k]={}});
+if(!Array.isArray(S.days))S.days=[];
 if(!D[S.c])S.c='tgs';
-if(!MODES.some(m=>m[0]===S.m))S.m='learn';
+if(!MODES.some(m=>m[0]===S.m))S.m='today';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const C=()=>D[S.c];
 const cid=(c,t,i)=>c+'.'+t+'.'+i, qid=(c,t,i)=>c+'.'+t+'.q'+i;
+const toast=m=>{document.querySelectorAll('.toast').forEach(x=>x.remove());const el=document.createElement('div');el.className='toast';el.textContent=m;document.body.append(el);setTimeout(()=>el.remove(),3200)};
+
+/* ---------- fechas, racha y repetición espaciada ---------- */
+const DAY=864e5;
+const d0=()=>{const d=new Date();d.setHours(0,0,0,0);return d.getTime()};
+const dayAt=off=>{const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+off);return d};
+const iso=t=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const daysTo=c=>{const s=S.exam[c];if(!/^\d{4}-\d\d-\d\d$/.test(s||''))return null;const [y,m,d]=s.split('-').map(Number);return Math.round((new Date(y,m-1,d).getTime()-d0())/DAY)};
+const dayName=off=>{const t=dayAt(off).toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'long'});return off===0?'Hoy, '+t:off===1?'Mañana, '+t:t.charAt(0).toUpperCase()+t.slice(1)};
+const pl=(n,a,b)=>n+' '+(n===1?a:b);
+const mark=()=>{const k=iso(d0());if(!S.days.includes(k)){S.days.push(k);if(S.days.length>200)S.days.shift()}};
+const streak=()=>{const d=dayAt(0);if(!S.days.includes(iso(d)))d.setDate(d.getDate()-1);let n=0;while(S.days.includes(iso(d))){n++;d.setDate(d.getDate()-1)}return n};
+// Leitner con fechas: caja 1..5 → 1, 2, 4, 7, 14 días; el intervalo se acorta a ~30 % de los días que faltan al examen (Cepeda et al., 2008)
+const INT=[0,1,2,4,7,14];
+function sched(c,id,r,again){const b=S.box[id]||0;let nb,iv;
+  if(again&&r===2){nb=Math.max(b,1);iv=1}
+  else{nb=r===2?Math.min(5,Math.max(b,1)+1):r===1?Math.max(b,1):1;iv=r===0?0:r===1?Math.max(1,Math.floor(INT[nb]/2)):INT[nb]}
+  const ex=daysTo(c);if(ex!=null&&ex>1)iv=Math.min(iv,Math.max(1,Math.round(ex*.3)));
+  S.box[id]=nb;S.due[id]=d0()+iv*DAY;mark()}
+const isDue=id=>!!S.box[id]&&(S.due[id]==null||S.due[id]<=d0());
 const tpct=(c,t)=>{const T=D[c].T[t];let s=0;T.c.forEach((_,i)=>s+=(S.box[cid(c,t,i)]||0)/5);T.q.forEach((_,i)=>s+=S.qk[qid(c,t,i)]?1:0);return s/(T.c.length+T.q.length)};
 const cpct=c=>D[c].T.reduce((s,_,t)=>s+tpct(c,t),0)/D[c].T.length;
-const toast=m=>{const el=document.createElement('div');el.className='toast';el.textContent=m;document.body.append(el);setTimeout(()=>el.remove(),2600)};
+const dueCount=c=>D[c].T.reduce((s,T,t)=>s+T.c.filter((_,i)=>isDue(cid(c,t,i))).length,0);
 
 /* ---------- sonido, vibración, voz ---------- */
 let ac=null;
@@ -573,6 +653,7 @@ const tone=(f,d=.12,type='sine',v=.15,t0=0)=>{if(!S.snd)return;try{ac=ac||new(wi
 const good=()=>{tone(660,.12);tone(990,.2,'sine',.15,.1);buzz(30)};
 const bad=()=>{tone(170,.28,'square',.07);buzz([70,40,70])};
 const tick=()=>tone(440,.05,'triangle',.08);
+const chime=()=>{tone(784,.25);tone(988,.25,'sine',.15,.22);tone(1175,.45,'sine',.15,.44);buzz([200,100,200])};
 const SC=[0,2,4,5,7,9,11];const note=r=>261.63*2**((SC[r%7]+12*Math.floor(r/7))/12);
 const syn=window.speechSynthesis;let voice=null,speaking=false;
 const pickVoice=()=>{try{const vs=syn.getVoices();voice=vs.find(v=>/^es[-_](PE|419|MX|US|CO|AR)/i.test(v.lang))||vs.find(v=>/^es/i.test(v.lang))||null}catch(e){}};
@@ -584,63 +665,165 @@ function say(parts,labels){if(!syn){toast('Este navegador no tiene voz disponibl
 const topicSpeech=T=>['Tema: '+T.t+'.',...T.p,'Truco para recordar: '+T.m,'Ancla sensorial: '+T.s];
 function podUI(){const b=$('#podBtn');b.innerHTML=IC.spk+(speaking?' Detener voz':' Escuchar curso');let bar=$('.pod');if(speaking&&!bar){bar=document.createElement('div');bar.className='pod';bar.innerHTML='<span>Escuchando: <b id="podLbl">…</b></span><button class="btn sm" data-a="stop">Detener</button>';document.body.append(bar)}if(!speaking&&bar)bar.remove()}
 
+/* ---------- Pomodoro: 25 min de foco + 5 de descanso ---------- */
+let PO=null,poT=null;
+const mmss=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function poTick(){const b=$('#poBtn');if(!PO){b.innerHTML=IC.clk+' Pomodoro';b.setAttribute('aria-pressed','false');return}
+  const left=Math.max(0,Math.round((PO.end-Date.now())/1000));b.innerHTML=IC.clk+(PO.ph==='f'?' Foco ':' Descanso ')+mmss(left);b.setAttribute('aria-pressed','true');
+  if(left>0)return;chime();
+  if(PO.ph==='f'){const k=iso(d0());S.pomo[k]=(S.pomo[k]||0)+1;mark();save();toast('¡25 minutos! Descansa 5: párate, toma agua y mira lejos.');PO={ph:'b',end:Date.now()+5*60e3}}
+  else{toast('Fin del descanso. Toca Pomodoro para otro bloque.');PO=null;clearInterval(poT)}
+  poTick();if(S.m==='today')view()}
+function poToggle(){clearInterval(poT);if(PO){PO=null;poTick();toast('Pomodoro detenido');return}
+  PO={ph:'f',end:Date.now()+25*60e3};poT=setInterval(poTick,1000);tick();poTick();toast('25 minutos de foco: silencia el celular y elige un solo tema.')}
+
 /* ---------- render principal ---------- */
 const root=document.documentElement;
+const GEN={today:['Tu repaso de hoy','Los 4 cursos juntos: repaso espaciado, plan hasta tus exámenes y Pomodoro.'],methods:['Cómo estudiar mejor','Técnicas con respaldo científico y cómo las aplica esta app.']};
 function tabs(){
   ['snd','vib'].forEach(k=>$('#'+k).checked=!!S[k]);$('#rate').value=S.rate;
-  const c=C();root.style.setProperty('--c',c.col);root.style.setProperty('--ci',c.ink);
-  $('#cname').textContent=c.n;$('#cnote').textContent=c.note;
-  const nc=c.T.reduce((s,T)=>s+T.c.length,0),nq=c.T.reduce((s,T)=>s+T.q.length,0);
-  $('#stats').textContent=`${c.T.length} temas · ${nc} fichas · ${nq} preguntas · dominio ${Math.round(cpct(S.c)*100)} %`+(S.best[S.c]!=null?` · mejor examen ${S.best[S.c]}/20`:'');
-  $('#ctabs').innerHTML=ORDER.map(k=>`<button class="ctab${k===S.c?' on':''}" data-c="${k}" style="--k:${D[k].col}" aria-pressed="${k===S.c}"><span class="dot"></span>${D[k].sh}<span class="pc">${Math.round(cpct(k)*100)} %</span></button>`).join('');
+  const c=C(),g=GEN[S.m];root.style.setProperty('--c',g?'#262b35':c.col);root.style.setProperty('--ci',g?'#ffffff':c.ink);
+  $('#cname').textContent=g?g[0]:c.n;$('#cnote').textContent=g?g[1]:c.note;
+  const nc=c.T.reduce((s,T)=>s+T.c.length,0),nq=c.T.reduce((s,T)=>s+T.q.length,0),dx=daysTo(S.c);
+  $('#stats').textContent=g?`Racha de ${pl(streak(),'día','días')} · ${pl(ORDER.reduce((s,k)=>s+dueCount(k),0),'ficha','fichas')} para repasar hoy`:`${c.T.length} temas · ${nc} fichas · ${nq} preguntas · dominio ${Math.round(cpct(S.c)*100)} % · ${pl(dueCount(S.c),'ficha','fichas')} para hoy`+(S.best[S.c]!=null?` · mejor examen ${S.best[S.c]}/20`:'')+(dx!=null&&dx>=0?` · examen ${dx===0?'hoy':dx===1?'mañana':'en '+dx+' días'}`:'');
+  $('#ctabs').innerHTML=ORDER.map(k=>`<button class="ctab${k===S.c&&!g?' on':''}" data-c="${k}" style="--k:${D[k].col}" aria-pressed="${k===S.c&&!g}"><span class="dot"></span>${D[k].sh}<span class="pc">${Math.round(cpct(k)*100)} %</span></button>`).join('');
   $('#modes').innerHTML=MODES.map(([k,l])=>`<button class="mode${k===S.m?' on':''}" data-m="${k}" aria-pressed="${k===S.m}">${l}</button>`).join('');
   podUI();
 }
 function rail(){
   const c=C(),r=$('#rail'),w=$('#wrap');
-  if(S.m==='match'||S.m==='exam'){r.hidden=true;w.classList.add('full');return}
+  if(['match','exam','today','methods'].includes(S.m)){r.hidden=true;w.classList.add('full');return}
   r.hidden=false;w.classList.remove('full');
   if(S.m==='lab'){if(!c.labs.includes(S.lab[S.c]))S.lab[S.c]=c.labs[0];r.innerHTML='<p class="rh">Laboratorios</p>'+c.labs.map(k=>`<button class="ti${S.lab[S.c]===k?' on':''}" data-lab="${k}"><small>Interactivo</small><span>${LABS[k]}</span></button>`).join('');}
-  else{const all=S.m!=='learn';if(!all&&S.t<0)S.t=0;if(S.t>=c.T.length)S.t=0;
-    r.innerHTML='<p class="rh">Temas</p>'+(all?`<button class="ti${S.t<0?' on':''}" data-t="-1"><small>Mezcla</small><span>Todos los temas</span></button>`:'')+c.T.map((T,i)=>{const p=Math.round(tpct(S.c,i)*100);return `<button class="ti${S.t===i?' on':''}" data-t="${i}"><small>${esc(T.u)} · ${p} %</small><span>${esc(T.t)}</span><i class="bar"><b style="width:${p}%"></b></i></button>`}).join('');}
+  else{const all=S.m==='cards'||S.m==='quiz';if(!all&&S.t<0)S.t=0;if(S.t>=c.T.length)S.t=0;
+    r.innerHTML='<p class="rh">Temas</p>'+(all?`<button class="ti${S.t<0?' on':''}" data-t="-1"><small>Intercalado</small><span>Todos los temas</span></button>`:'')+c.T.map((T,i)=>{const p=Math.round(tpct(S.c,i)*100),k=S.c+'.'+i;return `<button class="ti${S.t===i?' on':''}" data-t="${i}"><small>${esc(T.u)} · ${p} %${S.fx[k]?` · explicado ${S.fx[k].got}/${S.fx[k].of}`:S.lt[k]?' · estudiado':''}</small><span>${esc(T.t)}</span><i class="bar"><b style="width:${p}%"></b></i></button>`}).join('');}
   const on=r.querySelector('.on');if(on&&r.scrollWidth>r.clientWidth+4)r.scrollLeft=on.offsetLeft-r.offsetLeft-16;
 }
-let timer=null;
-function view(){clearInterval(timer);if(S.m!=='exam')EX=null;const v=$('#view');({learn,cards,quiz,match,lab,exam})[S.m](v);save()}
+let timer=null,ACTIVE=null;
+function view(){clearInterval(timer);if(S.m!=='exam')EX=null;ACTIVE=null;const v=$('#view');({today,learn,explain,cards,quiz,match,lab,exam,methods})[S.m](v);save()}
 const paint=()=>{tabs();rail();view()};
 const refresh=()=>{tabs();rail();save()};
 
+/* ---------- Motor de repaso: fichas y preguntas con reaprendizaje sucesivo ---------- */
+const RUNS={};let RUN=null;
+const cardItem=(c,t,i)=>({k:'c',c,t,i,q:D[c].T[t].c[i][0],a:D[c].T[t].c[i][1]});
+const qItem=(c,t,i)=>{const x=D[c].T[t].q[i],idx=shuf(x[1].map((_,k)=>k));return{k:'q',c,t,i,q:x[0],o:idx.map(k=>x[1][k]),ok:idx.indexOf(x[2]),why:x[3]}};
+function startRun(kind,key,items){RUN=RUNS[kind]={kind,key,items,i:0,flip:false,sel:null,typed:'',st:{c:[0,0,0],q:0,qn:0},miss:{},t0:Date.now(),on:true};return RUN}
+const topicsSel=()=>S.t<0?C().T.map((_,i)=>i):[S.t];
+function runCards(){const c=S.c;let L=[];topicsSel().forEach(t=>D[c].T[t].c.forEach((_,i)=>L.push(cardItem(c,t,i))));
+  const pr=o=>{const id=cid(c,o.t,o.i);return isDue(id)?0:S.box[id]?1+S.box[id]:.5};L=shuf(L).sort((a,b)=>pr(a)-pr(b));if(S.t<0)L=L.slice(0,20);startRun('cards','cards|'+c+'|'+S.t,L)}
+function runQuiz(){const c=S.c;let L=[];topicsSel().forEach(t=>D[c].T[t].q.forEach((_,i)=>L.push(qItem(c,t,i))));L=shuf(L);
+  if(S.t<0){const w=o=>{const v=S.qk[qid(c,o.t,o.i)];return v===0?0:v==null?.5:1};L=shuf(L.sort((a,b)=>w(a)-w(b)).slice(0,15))}startRun('quiz','quiz|'+c+'|'+S.t,L)}
+function todayCounts(){let due=[],weak=[],fresh=[],mastered=0,total=0;
+  ORDER.forEach(c=>D[c].T.forEach((T,t)=>{T.c.forEach((_,i)=>{const id=cid(c,t,i);total++;if((S.box[id]||0)>=4)mastered++;if(isDue(id))due.push([c,t,i]);else if(!S.box[id])fresh.push([c,t,i])});T.q.forEach((_,i)=>{if(S.qk[qid(c,t,i)]===0)weak.push([c,t,i])})}));
+  const nd=Math.min(due.length,30),nw=Math.min(weak.length,8),nn=Math.min(fresh.length,Math.max(0,Math.min(10,30-nd-nw)));return{due,weak,fresh,nd,nw,nn,mastered,total}}
+function runToday(){const k=todayCounts(),ex=c=>{const d=daysTo(c);return d==null||d<0?99:d};
+  const due=shuf(k.due).sort((a,b)=>S.box[cid(...a)]-S.box[cid(...b)]).slice(0,k.nd).map(x=>cardItem(...x));
+  const weak=shuf(k.weak).slice(0,k.nw).map(x=>qItem(...x));
+  const fresh=shuf(k.fresh).sort((a,b)=>(S.lt[a[0]+'.'+a[1]]?0:1)-(S.lt[b[0]+'.'+b[1]]?0:1)||ex(a[0])-ex(b[0])||a[1]-b[1]).slice(0,k.nn).map(x=>cardItem(...x));
+  const L=shuf([...due,...weak,...fresh]);if(L.length){startRun('today','today',L).day=iso(d0())}return L.length}
+function runner(v){const R=RUN;ACTIVE=R;if(R.i>=R.items.length)return runDone(v);const o=R.items[R.i],X=D[o.c],col=`--c:${X.col};--ci:${X.ink}`,exit=R.kind==='today'||R.kind==='pre';
+  const head=`<div class="runbar"><span class="meta">${R.i+1} de ${R.items.length} · ${esc(X.sh)} · ${esc(X.T[o.t].t)}</span>${exit?'<button class="btn sm" data-a="run-exit">Pausar</button>':''}</div><div class="prog"><b style="width:${R.i/R.items.length*100}%"></b></div>`;
+  if(o.k==='c'){const b=S.box[cid(o.c,o.t,o.i)]||0,dis=R.flip?'':'disabled';
+    v.innerHTML=`<div class="run">${head}<div class="deck" style="${col}"><div class="card${R.flip?' flip':''}" data-a="flip" role="button" tabindex="0" aria-label="Voltear ficha"><div class="face fr"><span class="tag">${o.retry?'Otra vez · ':''}Ficha${b?'':' nueva'}</span><p>${fmt(o.q)}</p><small>Responde en voz alta o escríbelo abajo, luego toca para voltear</small></div><div class="face bk"><span class="tag">Respuesta</span><p>${fmt(o.a)}</p><small id="echo">${R.typed?'Tú escribiste: '+esc(R.typed):''}</small></div></div>
+    <input id="typed" class="typed" placeholder="Escribe tu respuesta antes de voltear (opcional)" value="${esc(R.typed)}" aria-label="Tu respuesta" autocomplete="off"></div>
+    <div class="rate"><button class="btn r0" data-r="0" ${dis}>No la sabía <kbd>1</kbd></button><button class="btn" data-r="1" ${dis}>Dudé <kbd>2</kbd></button><button class="btn r2" data-r="2" ${dis}>La sabía <kbd>3</kbd></button></div>
+    <div class="deckbar"><span class="boxes" title="Caja de repaso: más llena, más días hasta volver a verla">Caja ${[1,2,3,4,5].map(k=>`<i class="${k<=b?'on':''}"></i>`).join('')}</span><button class="btn sm" data-a="say-card">${IC.spk} Escuchar</button></div></div>`}
+  else{const ans=R.sel!==null,ok=R.sel===o.ok;
+    v.innerHTML=`<div class="run">${head}<div class="qbox" style="${col}"><span class="tag">${o.retry?'Otra vez · ':''}${R.kind==='pre'?'Pre-test: intenta aunque no sepas':'Pregunta'}</span><h2 class="q">${fmt(o.q)}</h2>
+    <div class="opts">${o.o.map((x,k)=>`<button class="opt${ans?(k===o.ok?' ok':(k===R.sel?' no':'')):''}" data-o="${k}" ${ans?'disabled':''}><kbd>${k+1}</kbd><span>${fmt(x)}</span></button>`).join('')}</div>
+    ${ans?`<div class="why ${ok?'ok':'no'}"><b>${ok?'¡Correcto!':'No exactamente.'}</b> ${fmt(o.why)}${!ok&&!o.retry&&R.kind!=='pre'?' <i>Volverá en unos momentos para que la fijes.</i>':''}</div><button class="btn pri" data-a="q-next">${R.i+1<R.items.length?'Siguiente':'Ver resultado'} <kbd>Enter</kbd></button>`:`<button class="btn sm" data-a="say-q">${IC.spk} Escuchar pregunta</button>`}</div></div>`}}
+function runDone(v){const R=RUN,st=R.st,min=Math.max(1,Math.round((Date.now()-R.t0)/60000)),nc=st.c[0]+st.c[1]+st.c[2];
+  const worst=Object.entries(R.miss).sort((a,b)=>b[1]-a[1])[0],wt=worst&&worst[0].split('.');let h;
+  if(R.kind==='pre')h=`<h2>Pre-test listo</h2><p class="mut">Acertaste ${st.q} de ${st.qn}. Si fallaste, mejor: ahora tu cerebro sabe qué buscar mientras lees.</p><div class="acts"><button class="btn pri" data-a="run-exit">Ahora lee el tema</button></div>`;
+  else h=`${st.qn?`<p class="big">${st.q}/${st.qn}</p>`:''}<h2>${R.kind==='today'?'¡Sesión de hoy completada!':'Ronda terminada'}</h2>
+    <p class="mut">${nc?`Fichas: sabías ${st.c[2]} · dudaste ${st.c[1]} · no sabías ${st.c[0]}. `:''}${st.qn?`Preguntas al primer intento: ${st.q} de ${st.qn} (≈ ${Math.round(st.q/st.qn*20)}/20). `:''}${min} min.</p>
+    <p>${R.items.some(o=>o.retry)?'Lo que fallaste volvió hasta salir bien y regresará en los próximos días: así se fija en la memoria de largo plazo.':'¡Sin errores! Esas fichas volverán más espaciadas.'}</p>
+    <div class="acts">${R.kind==='today'?'<button class="btn pri" data-a="run-exit">Volver a Hoy</button>':'<button class="btn pri" data-a="run-new">Otra ronda</button>'}${worst?`<button class="btn" data-go="${wt[0]}|learn|${wt[1]}">Repasar «${esc(D[wt[0]].T[+wt[1]].t)}»</button>`:''}${R.kind==='cards'?'<button class="btn" data-a="to-quiz">Pasar a práctica</button>':''}</div>`;
+  v.innerHTML=`<div class="done">${h}</div>`}
+function flip(){const R=RUN;if(!R||R.i>=R.items.length||R.items[R.i].k!=='c')return;R.flip=!R.flip;tick();const el=$('.card');el&&el.classList.toggle('flip',R.flip);document.querySelectorAll('[data-r]').forEach(b=>b.disabled=!R.flip);const e=$('#echo');if(e)e.textContent=R.typed?'Tú escribiste: '+R.typed:'';if(document.activeElement&&document.activeElement.id==='typed')document.activeElement.blur()}
+function rate(r){const R=RUN,o=R.items[R.i];sched(o.c,cid(o.c,o.t,o.i),r,o.retry);if(!o.retry)R.st.c[r]++;
+  if(r===0&&(o.rep||0)<3)R.items.splice(Math.min(R.items.length,R.i+4),0,{...o,rep:(o.rep||0)+1,retry:1});
+  else if(r===1&&!o.rep)R.items.push({...o,rep:1,retry:1});
+  if(r<2)R.miss[o.c+'.'+o.t]=(R.miss[o.c+'.'+o.t]||0)+1;
+  r===2?good():r===1?tone(520,.12,'triangle',.12):tone(220,.18,'triangle',.12);
+  R.i++;R.flip=false;R.typed='';refresh();runner($('#view'))}
+function answer(k){const R=RUN,o=R.items[R.i];if(R.sel!==null)return;R.sel=k;const ok=k===o.ok;
+  if(!o.retry){S.qk[qid(o.c,o.t,o.i)]=ok?1:0;R.st.qn++;if(ok)R.st.q++}mark();
+  if(ok)good();else{bad();R.miss[o.c+'.'+o.t]=(R.miss[o.c+'.'+o.t]||0)+1;if(!o.retry&&R.kind!=='pre')R.items.splice(Math.min(R.items.length,R.i+4),0,{...qItem(o.c,o.t,o.i),rep:1,retry:1})}
+  refresh();runner($('#view'))}
+function cards(v){const k='cards|'+S.c+'|'+S.t;RUN=RUNS.cards;if(!RUN||RUN.key!==k)runCards();runner(v)}
+function quiz(v){const k='quiz|'+S.c+'|'+S.t;RUN=RUNS.quiz;if(!RUN||RUN.key!==k)runQuiz();runner(v)}
+
+/* ---------- Hoy: sesión diaria, fechas de examen y plan ---------- */
+const ROUT=[['Sesión de hoy','10 min','Repaso espaciado y mezclado de los 4 cursos.'],['Pomodoro 1','25 min','Un tema nuevo de tu plan: pre-test, Aprender y luego Explicar sin mirar.'],['Descanso','5 min','Párate, toma agua, mira lejos. Sin redes sociales.'],['Pomodoro 2','25 min','Fichas y Práctica de ese tema. Si es de cálculo o código, Laboratorio.'],['Antes de dormir','5 min','Unas fichas rápidas y a dormir 7 a 9 horas: el sueño fija lo aprendido.']];
+const routHTML=()=>`<ol class="steps">${ROUT.map(([a,b,c])=>`<li><b>${a}</b> <span class="mut">· ${b}</span><br>${c}</li>`).join('')}</ol>`;
+const countdown=c=>{const d=daysTo(c);return d==null?'Sin fecha':d<0?'Ya pasó':d===0?'¡Es hoy!':d===1?'Mañana':`Faltan ${d} días`};
+function planDays(){const days=[],td=iso(d0());let any=false;const add=(off,o)=>{(days[off]=days[off]||[]).push(o)};
+  ORDER.forEach(c=>{const E=daysTo(c);if(E==null||E<0||E>60)return;any=true;const X=D[c],sh=X.sh;
+    add(E,{c,id:'exam',txt:`Examen de ${sh}: solo 15 min de fichas, nada nuevo; lleva tu ancla (aroma o chicle)`,go:`${c}|cards|-1`});
+    if(E>=1)add(E-1,{c,id:'sim',txt:`Simulacro de ${sh} con reloj, corrige cada error y duerme temprano`,go:`${c}|exam`});
+    if(E>=3)add(E-2,{c,id:'mix',txt:`Práctica intercalada de ${sh}: todos los temas`,go:`${c}|quiz|-1`});
+    const slots=E>=3?E-2:E===2?1:0,all=X.T.map((_,t)=>t),now=all.filter(t=>S.lt[c+'.'+t]===td),rest=all.filter(t=>!S.lt[c+'.'+t]);
+    const tk=t=>({c,id:'t'+t,txt:`Aprende y explica: ${X.T[t].t}`,go:`${c}|learn|${t}`});
+    now.forEach(t=>add(0,tk(t)));
+    if(slots>0){const per=Math.ceil((rest.length+now.length)/slots);rest.splice(0,Math.max(0,per-now.length)).forEach(t=>add(0,tk(t)));for(let d=1;d<slots&&rest.length;d++)rest.splice(0,Math.ceil(rest.length/(slots-d))).forEach(t=>add(d,tk(t)))}
+    else if(rest.length)add(0,{c,id:'cram',txt:`Ya no hay días para temas nuevos: Fichas de todos los temas de ${sh} (${rest.length} sin estudiar)`,go:`${c}|cards|-1`});
+  });return any?days:null}
+function planHTML(){const days=planDays();if(!days)return '<p class="mut">Escribe arriba la fecha de al menos un examen y armo tu plan día por día. Se reajusta solo según lo que avances.</p>';
+  let h='<p class="mut">Cada día empieza con la Sesión de hoy. Los temas pendientes se reparten entre los días que quedan; si avanzas más rápido, el plan se ajusta solo.</p>';
+  days.forEach((L,off)=>{if(!L)return;const date=iso(dayAt(off).getTime());h+=`<div class="day"><h4>${esc(dayName(off))}</h4>${L.map(o=>{const dn=o.id[0]==='t'?!!S.lt[o.c+'.'+o.id.slice(1)]:!!S.done[date+'|'+o.c+'|'+o.id];return `<div class="task${dn?' dn':''}"><button class="chk${dn?' on':''}" data-pt="${off}|${o.c}|${o.id}" aria-pressed="${dn}" aria-label="Marcar como hecho">${dn?'✓':''}</button><span class="cchip" style="--k:${D[o.c].col};--ki:${D[o.c].ink}">${D[o.c].sh}</span><button class="tlink" data-go="${o.go}">${esc(o.txt)}</button></div>`}).join('')}</div>`});return h}
+function today(v){const T=RUNS.today;if(T&&T.on){RUN=T;return runner(v)}
+  const k=todayCounts(),n=k.nd+k.nw+k.nn,mins=Math.max(1,Math.round((k.nd+k.nn)*.35+k.nw*.7)),cont=T&&T.i<T.items.length&&T.day===iso(d0());
+  const fecha=new Date().toLocaleDateString('es-PE',{weekday:'long',day:'numeric',month:'long'});
+  v.innerHTML=`<div class="today"><section class="hero"><p class="meta">${esc(fecha.charAt(0).toUpperCase()+fecha.slice(1))}</p><h2>Tu sesión de hoy</h2>
+    <p>${n?`${pl(k.nd,'ficha','fichas')} que toca repasar · ${pl(k.nn,'nueva','nuevas')} · ${pl(k.nw,'pregunta','preguntas')} que fallaste antes. Todo mezclado entre los 4 cursos. Unos ${mins} min.`:'¡Estás al día! Aprende un tema nuevo de tu plan o haz un simulacro.'}</p>
+    <div class="acts">${cont?`<button class="btn pri" data-a="today-go">Continuar (${T.i} de ${T.items.length})</button>`:''}<button class="btn${cont?'':' pri'}" data-a="today-new" ${n?'':'disabled'}>${cont?'Empezar de nuevo':'Empezar sesión'}</button><button class="btn" data-a="pomo">${PO?'Detener Pomodoro':'Pomodoro de 25 min'}</button></div>
+    <div class="kpis"><div><small>Racha</small><b>${pl(streak(),'día','días')}</b></div><div><small>Pomodoros hoy</small><b>${S.pomo[iso(d0())]||0}</b></div><div><small>Fichas dominadas</small><b>${k.mastered} de ${k.total}</b></div></div></section>
+    <section><h3>Fechas de tus exámenes finales</h3><div class="exams">${ORDER.map(c=>`<label class="exd" style="--k:${D[c].col}"><span><i class="dot"></i>${D[c].n}</span><input type="date" data-ex="${c}" value="${esc(S.exam[c]||'')}"><small>${countdown(c)}</small></label>`).join('')}</div></section>
+    <section><h3>Tu plan hasta el examen</h3>${planHTML()}</section>
+    <section><h3>Cómo estudiar cada día (≈ 1 hora)</h3>${routHTML()}<p class="mut">Por qué funciona: <button class="tlink" data-m="methods">mira la ciencia en Métodos</button>.</p></section></div>`}
+
 /* ---------- Aprender ---------- */
-function learn(v){const c=C(),T=c.T[S.t];
-  v.innerHTML=`<article class="sheet"><p class="meta">${esc(T.u)} · Tema ${S.t+1} de ${c.T.length}</p><h2>${esc(T.t)}</h2>
-  <div class="acts"><button class="btn pri" data-a="say-topic">${IC.spk} Escuchar tema</button><button class="btn" data-a="to-cards">Fichas de este tema</button><button class="btn" data-a="to-quiz">Practicar este tema</button></div>
+function learn(v){const c=S.c,T=C().T[S.t],key=c+'.'+S.t,P=RUNS.pre;if(P&&P.on&&P.key==='pre|'+key){RUN=P;return runner(v)}
+  const fresh=!S.lt[key]&&T.c.every((_,i)=>!S.box[cid(c,S.t,i)])&&T.q.every((_,i)=>S.qk[qid(c,S.t,i)]==null),lab=LABFOR[key];
+  v.innerHTML=`<article class="sheet"><p class="meta">${esc(T.u)} · Tema ${S.t+1} de ${C().T.length}</p><h2>${esc(T.t)}</h2>
+  ${fresh?`<div class="pre"><div><b>Antes de leer: pre-test de 3 preguntas.</b> Intentar responder antes de estudiar, aunque falles, hace que recuerdes más después.</div><button class="btn pri" data-a="pre-go">Hacer pre-test</button></div>`:''}
+  <div class="acts"><button class="btn${fresh?'':' pri'}" data-a="say-topic">${IC.spk} Escuchar tema</button>${lab?`<button class="btn" data-a="to-lab">Verlo en el laboratorio</button>`:''}</div>
   <ul class="pts">${T.p.map(x=>`<li>${fmt(x)}</li>`).join('')}</ul>
   <div class="hooks"><section class="hook"><h3>Truco para recordar</h3><p>${fmt(T.m)}</p></section><section class="hook sen"><h3>Ancla sensorial</h3><p>${fmt(T.s)}</p></section></div>
-  <div class="pager"><button class="btn" data-a="prev" ${S.t===0?'disabled':''}>Tema anterior</button><button class="btn pri" data-a="next" ${S.t===c.T.length-1?'disabled':''}>Siguiente tema</button></div></article>`}
+  <div class="after"><h3>Ya lo leíste: ahora recupéralo</h3><p class="mut">Releer da sensación de dominio, pero recordar sin mirar es lo que fija. Explícalo con tus palabras y luego practica.</p>
+  <div class="acts"><button class="btn pri" data-a="to-explain">Explicar sin mirar</button><button class="btn" data-a="to-cards">Fichas</button><button class="btn" data-a="to-quiz">Práctica</button><button class="btn" data-a="lt-toggle" aria-pressed="${!!S.lt[key]}">${S.lt[key]?'Estudiado ✓':'Marcar como estudiado'}</button></div></div>
+  <div class="pager"><button class="btn" data-a="prev" ${S.t===0?'disabled':''}>Tema anterior</button><button class="btn" data-a="next" ${S.t===C().T.length-1?'disabled':''}>Siguiente tema</button></div></article>`}
 
-/* ---------- Fichas (repetición espaciada, 5 cajas) ---------- */
-let DK=null;
-function deckFor(only){const c=C(),ts=S.t<0?c.T.map((_,i)=>i):[S.t];let L=[];ts.forEach(t=>c.T[t].c.forEach((x,i)=>L.push({t,i,q:x[0],a:x[1]})));if(only)L=L.filter(o=>only.includes(o.t+'.'+o.i));L=shuf(L).sort((a,b)=>(S.box[cid(S.c,a.t,a.i)]||0)-(S.box[cid(S.c,b.t,b.i)]||0));DK={key:S.c+S.t,list:L,i:0,flip:false,res:[0,0,0],miss:[]}}
-function cards(v){if(!DK||DK.key!==S.c+S.t)deckFor();
-  if(DK.i>=DK.list.length){v.innerHTML=`<div class="done"><h2>Ronda terminada</h2><p class="mut">Sabías ${DK.res[2]} · Dudaste ${DK.res[1]} · No sabías ${DK.res[0]}</p><div class="acts">${DK.miss.length?`<button class="btn pri" data-a="deck-miss">Repetir las ${DK.miss.length} que fallé</button>`:''}<button class="btn" data-a="deck-new">Nueva ronda</button><button class="btn" data-a="to-quiz">Pasar a práctica</button></div></div>`;return}
-  const o=DK.list[DK.i],b=S.box[cid(S.c,o.t,o.i)]||0,dis=DK.flip?'':'disabled';
-  v.innerHTML=`<div class="deck"><div class="card${DK.flip?' flip':''}" data-a="flip" role="button" tabindex="0" aria-label="Voltear ficha"><div class="face fr"><span class="tag">${esc(C().T[o.t].t)}</span><p>${fmt(o.q)}</p><small>Piensa tu respuesta en voz alta y toca para voltear</small></div><div class="face bk"><span class="tag">Respuesta</span><p>${fmt(o.a)}</p></div></div></div>
-  <div class="rate"><button class="btn r0" data-r="0" ${dis}>No la sabía <kbd>1</kbd></button><button class="btn" data-r="1" ${dis}>Dudé <kbd>2</kbd></button><button class="btn r2" data-r="2" ${dis}>La sabía <kbd>3</kbd></button></div>
-  <div class="deckbar"><span>Ficha ${DK.i+1} de ${DK.list.length}</span><span class="boxes" title="Caja de repaso">Caja ${[1,2,3,4,5].map(k=>`<i class="${k<=b?'on':''}"></i>`).join('')}</span><button class="btn sm" data-a="say-card">${IC.spk} Escuchar</button></div>`}
-function flip(){if(!DK||DK.i>=DK.list.length)return;DK.flip=!DK.flip;tick();const el=$('.card');el&&el.classList.toggle('flip',DK.flip);document.querySelectorAll('[data-r]').forEach(b=>b.disabled=!DK.flip)}
-function rate(r){const o=DK.list[DK.i],k=cid(S.c,o.t,o.i),b=S.box[k]||0;S.box[k]=r===2?Math.min(5,Math.max(b,1)+1):r===1?Math.max(b,1):1;DK.res[r]++;if(r<2)DK.miss.push(o.t+'.'+o.i);r===2?good():r===1?tone(520,.12,'triangle',.12):tone(220,.18,'triangle',.12);DK.i++;DK.flip=false;refresh();view()}
-
-/* ---------- Práctica (opción múltiple con retroalimentación) ---------- */
-let QZ=null;
-const mixQ=(t,i,x)=>{const idx=shuf(x[1].map((_,k)=>k));return{t,i,q:x[0],o:idx.map(k=>x[1][k]),ok:idx.indexOf(x[2]),why:x[3]}};
-function quizFor(){const c=C(),ts=S.t<0?c.T.map((_,i)=>i):[S.t];let L=[];ts.forEach(t=>c.T[t].q.forEach((x,i)=>L.push(mixQ(t,i,x))));L=shuf(L);if(S.t<0)L=L.slice(0,15);QZ={key:S.c+S.t,list:L,i:0,sel:null,sc:0,miss:[]}}
-function quiz(v){if(!QZ||QZ.key!==S.c+S.t)quizFor();
-  if(QZ.i>=QZ.list.length){const n=QZ.list.length;v.innerHTML=`<div class="done"><p class="big">${QZ.sc}/${n}</p><h2>${QZ.sc===n?'¡Perfecto!':QZ.sc/n>=.7?'¡Muy bien!':'Sigue practicando'}</h2><p class="mut">Equivale a ${Math.round(QZ.sc/n*20)} sobre 20.</p><div class="acts"><button class="btn pri" data-a="quiz-new">Otra ronda</button>${QZ.miss.length?'<button class="btn" data-a="to-learn-miss">Repasar el tema que más fallé</button>':''}</div></div>`;return}
-  const o=QZ.list[QZ.i],ans=QZ.sel!==null;
-  v.innerHTML=`<div class="qbox"><p class="meta">Pregunta ${QZ.i+1} de ${QZ.list.length} · ${esc(C().T[o.t].t)}</p><h2 class="q">${fmt(o.q)}</h2>
-  <div class="opts">${o.o.map((x,k)=>`<button class="opt${ans?(k===o.ok?' ok':(k===QZ.sel?' no':'')):''}" data-o="${k}" ${ans?'disabled':''}><kbd>${k+1}</kbd><span>${fmt(x)}</span></button>`).join('')}</div>
-  ${ans?`<div class="why ${QZ.sel===o.ok?'ok':'no'}"><b>${QZ.sel===o.ok?'¡Correcto!':'No exactamente.'}</b> ${fmt(o.why)}</div><button class="btn pri" data-a="q-next">${QZ.i+1<QZ.list.length?'Siguiente':'Ver resultado'} <kbd>Enter</kbd></button>`:`<button class="btn sm" data-a="say-q">${IC.spk} Escuchar pregunta</button>`}</div>`}
-function answer(k){const o=QZ.list[QZ.i];if(QZ.sel!==null)return;QZ.sel=k;const ok=k===o.ok;S.qk[qid(S.c,o.t,o.i)]=ok?1:0;if(ok){QZ.sc++;good()}else{QZ.miss.push(o.t);bad()}refresh();view()}
+/* ---------- Explicar: Feynman + recuerdo libre + interrogación elaborativa ---------- */
+let EXP={key:null};
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const STOP=new Set('como para pero cada todo toda todos todas solo esta este esto estos estas tiene tienen puede pueden porque cuando donde desde hasta entre sobre otro otra otros otras hace hacen sino tambien menos mayor menor mismo misma algo segun cual cuales sus ella ellos eso esos esas'.split(' '));
+const stems=s=>new Set(norm(s).replace(/`/g,'').split(/[^a-z0-9ñ]+/).filter(w=>w.length>=4&&!STOP.has(w)).map(w=>w.slice(0,5)));
+// shortcut: coincidencia aproximada de raíces de palabras, no entiende sinónimos; por eso el estudiante corrige las marcas
+const covers=(p,txt)=>{const a=stems(p),b=stems(txt);let n=0;a.forEach(w=>{if(b.has(w))n++});return a.size>0&&n>=Math.min(3,Math.ceil(a.size*.3))};
+const short=p=>{const s=String(p).replace(/`/g,'');return s.length>120?s.slice(0,117)+'…':s};
+function explain(v){const c=S.c,X=C(),T=X.T[S.t],key=c+'.'+S.t,prev=S.fx[key];if(EXP.key!==key)EXP={key,step:'w',txt:'',why:'',got:[],pr:[]};let h='';
+  if(EXP.step==='w')h=`<p class="meta">${esc(T.u)} · Paso 1 de 3 · Recuerdo libre</p><h2>Explica sin mirar: ${esc(T.t)}</h2>
+    <ol class="steps"><li>Cierra tus apuntes. Escribe o dicta todo lo que recuerdes, como si se lo explicaras a un amigo que no estudia tu carrera.</li><li>Usa palabras simples y al menos un ejemplo. Donde te trabes, ahí está tu vacío.</li></ol>
+    <textarea id="fxTxt" rows="9" placeholder="${esc(T.t)} es…">${esc(EXP.txt)}</textarea>
+    <div class="acts"><button class="btn pri" data-a="fx-cmp">Comparar con los puntos clave</button></div>
+    <p class="mut">En el celular puedes dictar con el micrófono del teclado. Explicarlo en voz alta también sirve.</p>
+    ${prev?`<details class="prev"><summary>Tu explicación anterior (${esc(prev.d)} · cubriste ${prev.got} de ${prev.of})</summary><p>${esc(prev.txt)}</p>${prev.why?`<p><b>Profundización:</b> ${esc(prev.why)}</p>`:''}</details>`:''}`;
+  else if(EXP.step==='c'){const n=EXP.got.length;h=`<p class="meta">${esc(T.u)} · Paso 2 de 3 · Compara</p><h2>Cubriste ${n} de ${T.p.length} puntos clave</h2>
+    <p class="mut">Marqué lo que parece que mencionaste (es aproximado). Toca cada punto para corregir. Los que quedan en rojo son tus vacíos: léelos con calma ahora.</p>
+    <div class="kpts">${T.p.map((p,i)=>{const on=EXP.got.includes(i);return `<button class="kpt${on?' on':''}" data-fk="${i}" aria-pressed="${on}"><span class="chk${on?' on':''}">${on?'✓':''}</span><span>${fmt(p)}</span></button>`}).join('')}</div>
+    <details class="prev" open><summary>Lo que escribiste</summary><p>${esc(EXP.txt)}</p></details>
+    <div class="acts"><button class="btn pri" data-a="fx-why">Paso 3: preguntas «¿por qué?»</button><button class="btn" data-a="fx-back">Volver a escribir</button></div>`}
+  else if(EXP.step==='y')h=`<p class="meta">${esc(T.u)} · Paso 3 de 3 · Profundiza</p><h2>Responde con tus palabras</h2>
+    <p class="mut">Preguntarte por qué algo es cierto y conectarlo con lo que ya sabes lo vuelve mucho más difícil de olvidar.</p>
+    <ol class="steps">${EXP.pr.map(x=>`<li>${fmt(x)}</li>`).join('')}</ol>
+    <textarea id="fxWhy" rows="7" placeholder="Porque…">${esc(EXP.why)}</textarea>
+    <div class="acts"><button class="btn pri" data-a="fx-save">Guardar</button><button class="btn" data-a="fx-save">Saltar y guardar</button></div>`;
+  else{const miss=T.p.length-EXP.got.length;h=`<div class="done" style="text-align:left;padding:10px 0"><h2>Explicación guardada</h2><p class="mut">${miss?`Te faltaron ${miss} puntos. Mañana vuelve a explicarlo sin mirar: cada intento cuesta menos.`:'¡Cubriste todos los puntos! Ahora fíjalo con práctica.'}</p>
+    <div class="acts" style="justify-content:flex-start">${miss?'<button class="btn pri" data-a="to-learn">Leer el tema otra vez</button>':''}<button class="btn${miss?'':' pri'}" data-a="to-cards">Fichas de este tema</button><button class="btn" data-a="to-quiz">Práctica</button>${S.t<X.T.length-1?'<button class="btn" data-a="fx-next">Siguiente tema</button>':''}</div></div>`}
+  v.innerHTML=`<article class="sheet">${h}</article>`}
 
 /* ---------- Unir pares ---------- */
 let MT=null;
@@ -650,22 +833,51 @@ function match(v){if(!MT||MT.key!==S.c)matchFor();
   v.innerHTML=`<div class="lab"><h2>Une cada pregunta con su respuesta</h2><p class="mut">Toca una pregunta y luego su respuesta. Ronda ${MT.round} · ${MT.done.length} de ${MT.P.length} pares.</p>
   <div class="match"><div class="mcol">${MT.L.map(i=>`<button class="mi${MT.done.includes(i)?' dn':''}${MT.sel===i?' sel':''}" data-ml="${i}" ${MT.done.includes(i)?'disabled':''}>${fmt(MT.P[i].q)}</button>`).join('')}</div><div class="mcol">${MT.R.map(i=>`<button class="mi${MT.done.includes(i)?' dn':''}" data-mr="${i}" ${MT.done.includes(i)?'disabled':''}>${fmt(MT.P[i].a)}</button>`).join('')}</div></div></div>`}
 
-/* ---------- Examen simulado ---------- */
+/* ---------- Examen simulado con predicción de nota ---------- */
 let EX=null;
+const mixQ=(t,i)=>qItem(S.c,t,i);
 function exam(v){
-  if(!EX){const c=C(),n=Math.min(20,c.T.reduce((s,T)=>s+T.q.length,0));v.innerHTML=`<div class="done"><h2>Simulacro de examen final</h2><p class="mut">${n} preguntas al azar de todo el curso · 25 minutos · nota sobre 20 · sin ayuda hasta el final.</p>${S.best[S.c]!=null?`<p>Tu mejor nota: <b>${S.best[S.c]}/20</b></p>`:''}<div class="acts"><button class="btn pri" data-a="ex-start">Empezar examen</button></div></div>`;return}
-  if(EX.done){const n=EX.list.length,ok=EX.list.filter((o,i)=>EX.ans[i]===o.ok).length,nota=Math.round(ok/n*20),by={};EX.list.forEach((o,i)=>{const b=by[o.t]=by[o.t]||[0,0];b[1]++;if(EX.ans[i]===o.ok)b[0]++});
+  if(!EX){const c=C(),n=Math.min(20,c.T.reduce((s,T)=>s+T.q.length,0));v.innerHTML=`<div class="done"><h2>Simulacro de examen final</h2><p class="mut">${n} preguntas al azar de todo el curso · 25 minutos · nota sobre 20 · sin ayuda hasta el final.</p>${S.best[S.c]!=null?`<p>Tu mejor nota: <b>${S.best[S.c]}/20</b></p>`:''}
+    <p><label class="fl" for="exPred">Antes de empezar: ¿qué nota crees que sacarás?</label><br><input id="exPred" type="number" min="0" max="20" inputmode="numeric" placeholder="0 a 20" style="width:120px;margin-top:8px"></p>
+    <div class="acts"><button class="btn pri" data-a="ex-start">Empezar examen</button></div><p class="mut" style="font-size:15px">Predecir tu nota entrena tu metacognición: al final verás si te sobreestimas o te subestimas.</p></div>`;return}
+  if(EX.done){const n=EX.list.length,ok=EX.list.filter((o,i)=>EX.ans[i]===o.ok).length,nota=Math.round(ok/n*20),by={};EX.list.forEach((o,i)=>{const b=by[o.t]=by[o.t]||[0,0];b[1]++;if(EX.ans[i]===o.ok)b[0]++});const df=EX.pred==null?null:EX.pred-nota;
     v.innerHTML=`<div class="qbox"><p class="big">${nota}/20</p><h2>${nota>=11?'Aprobado':'Aún no: repasa y vuelve a intentar'}</h2><p class="mut">${ok} de ${n} correctas${EX.left<=0?' · se acabó el tiempo':''}. Mejor nota: ${S.best[S.c]}/20.</p>
-    <h3 style="margin-top:18px">Resultado por tema</h3><div class="rows">${Object.keys(by).map(t=>{const [a,b]=by[t];return `<div class="row"><span>${esc(C().T[t].t)}</span><i class="bar"><b style="width:${a/b*100}%"></b></i><span>${a}/${b}</span></div>`}).join('')}</div>
+    ${df==null?'':`<p class="msg">Predijiste ${EX.pred} y sacaste ${nota}. ${df>=3?'Te sobreestimaste, algo muy común: la solución es más práctica de recuperación (Fichas, Práctica, Explicar), no releer.':df<=-3?'Te subestimaste: sabes más de lo que crees. Confía y sigue practicando.':'¡Buena calibración! Sabes bien lo que sabes y lo que no.'}</p>`}
+    <p class="mut">Tus errores ya entraron a la sesión de Hoy para repasarlos en los próximos días.</p>
+    <h3 style="margin-top:18px">Resultado por tema</h3><div class="rows">${Object.keys(by).map(t=>{const [a,b]=by[t];return `<div class="row"><button class="tlink" data-go="${S.c}|learn|${t}">${esc(C().T[t].t)}</button><i class="bar"><b style="width:${a/b*100}%"></b></i><span>${a}/${b}</span></div>`}).join('')}</div>
     <h3>Para corregir</h3>${EX.list.map((o,i)=>EX.ans[i]===o.ok?'':`<div class="miss"><p><b>${fmt(o.q)}</b></p><p>Tu respuesta: ${EX.ans[i]==null?'(sin responder)':fmt(o.o[EX.ans[i]])}</p><p>Correcta: <b>${fmt(o.o[o.ok])}</b>. ${fmt(o.why)}</p></div>`).join('')||'<p>¡Ninguna! Todo correcto.</p>'}
-    <div class="acts"><button class="btn pri" data-a="ex-start">Nuevo examen</button></div></div>`;return}
-  const o=EX.list[EX.i],mm=String(Math.floor(EX.left/60)).padStart(2,'0'),ss=String(EX.left%60).padStart(2,'0');
-  v.innerHTML=`<div class="qbox"><div class="pager" style="margin:0;align-items:center"><span class="meta">Pregunta ${EX.i+1} de ${EX.list.length}</span><span class="timer" id="exT">${mm}:${ss}</span></div><div class="prog"><b style="width:${EX.i/EX.list.length*100}%"></b></div>
+    <div class="acts"><button class="btn pri" data-a="ex-reset">Nuevo examen</button></div></div>`;return}
+  const o=EX.list[EX.i];
+  v.innerHTML=`<div class="qbox"><div class="pager" style="margin:0;align-items:center"><span class="meta">Pregunta ${EX.i+1} de ${EX.list.length}</span><span class="timer" id="exT">${mmss(EX.left)}</span></div><div class="prog"><b style="width:${EX.i/EX.list.length*100}%"></b></div>
   <h2 class="q">${fmt(o.q)}</h2><div class="opts">${o.o.map((x,k)=>`<button class="opt${EX.ans[EX.i]===k?' pick':''}" data-x="${k}"><kbd>${k+1}</kbd><span>${fmt(x)}</span></button>`).join('')}</div>
   <div class="pager"><button class="btn" data-a="ex-prev" ${EX.i===0?'disabled':''}>Anterior</button><button class="btn" data-a="ex-end">Terminar y calificar</button></div></div>`}
-function exStart(){const c=C();let L=[];c.T.forEach((T,t)=>T.q.forEach((x,i)=>L.push(mixQ(t,i,x))));EX={list:shuf(L).slice(0,20),i:0,ans:[],left:25*60,done:false};clearInterval(timer);timer=setInterval(()=>{if(!EX||EX.done){clearInterval(timer);return}EX.left--;const el=$('#exT');if(el)el.textContent=String(Math.floor(EX.left/60)).padStart(2,'0')+':'+String(EX.left%60).padStart(2,'0');if(EX.left<=0)exEnd()},1000);exam($('#view'))}
-function exEnd(){clearInterval(timer);EX.done=true;const n=EX.list.length,ok=EX.list.filter((o,i)=>EX.ans[i]===o.ok).length,nota=Math.round(ok/n*20);EX.list.forEach((o,i)=>S.qk[qid(S.c,o.t,o.i)]=EX.ans[i]===o.ok?1:0);S.best[S.c]=Math.max(S.best[S.c]??0,nota);nota>=11?good():bad();refresh();exam($('#view'));window.scrollTo({top:0})}
+function exStart(){const c=C(),pi=$('#exPred'),pv=pi&&pi.value!==''&&!isNaN(+pi.value)?Math.max(0,Math.min(20,Math.round(+pi.value))):null;let L=[];c.T.forEach((T,t)=>T.q.forEach((x,i)=>L.push(mixQ(t,i))));EX={list:shuf(L).slice(0,20),i:0,ans:[],left:25*60,done:false,pred:pv};clearInterval(timer);timer=setInterval(()=>{if(!EX||EX.done){clearInterval(timer);return}EX.left--;const el=$('#exT');if(el)el.textContent=mmss(EX.left);if(EX.left<=0)exEnd()},1000);exam($('#view'))}
+function exEnd(){clearInterval(timer);EX.done=true;const n=EX.list.length,ok=EX.list.filter((o,i)=>EX.ans[i]===o.ok).length,nota=Math.round(ok/n*20);EX.list.forEach((o,i)=>S.qk[qid(S.c,o.t,o.i)]=EX.ans[i]===o.ok?1:0);S.best[S.c]=Math.max(S.best[S.c]??0,nota);mark();nota>=11?good():bad();refresh();exam($('#view'));window.scrollTo({top:0})}
 function exAns(k){EX.ans[EX.i]=k;tick();if(EX.i+1<EX.list.length){EX.i++;exam($('#view'))}else exEnd()}
+
+/* ---------- Métodos: la ciencia y cómo se aplica ---------- */
+const EVL={a:'Evidencia alta',m:'Evidencia moderada',b:'Rinde poco'};
+const METH=[
+['Práctica de recuperación','a','Sacar la información de tu memoria la fortalece mucho más que releer. Equivocarte también ayuda, siempre que luego veas la respuesta correcta.','Fichas, Práctica, Unir, Explicar y Examen. Antes de voltear una ficha, respóndela en voz alta o escríbela.','Dunlosky et al. (2013); Roediger y Karpicke (2006).'],
+['Práctica espaciada','a','Repartir el estudio en varios días vence al atracón de la noche anterior. El repaso rinde más si dejas pasar algo de tiempo, sin llegar a olvidarlo todo.','Cada ficha tiene fecha de repaso (1, 2, 4, 7 y 14 días según lo bien que la sepas), acortada para que llegue antes de tu examen. Hoy junta las que tocan.','Dunlosky et al. (2013); Cepeda et al. (2008).'],
+['Reaprendizaje sucesivo','a','Practicar hasta acertar en cada sesión y repetirlo en sesiones espaciadas. Unas tres sesiones dan gran parte del beneficio.','Lo que fallas vuelve en la misma ronda hasta salir bien, y las preguntas falladas reaparecen en la sesión de los días siguientes.','Rawson y Dunlosky (2011, 2022).'],
+['Dormir bien','a','Durante el sueño profundo el cerebro consolida lo que aprendiste ese día. Desvelarte antes del examen sacrifica justo eso.','El plan pide dormir temprano la noche anterior y repasar poco el día del examen.','Diekelmann y Born (2010), Nature Reviews Neuroscience.'],
+['Práctica intercalada','m','Mezclar temas y tipos de problema te obliga a decidir qué método usar, que es lo que pide el examen. Se siente más difícil, pero se recuerda mejor.','La sesión de Hoy mezcla los 4 cursos; Fichas y Práctica tienen «Todos los temas».','Rohrer y Taylor (2007); Dunlosky et al. (2013).'],
+['Autoexplicación e interrogación elaborativa','m','Explicarte por qué algo es cierto y cómo se conecta con lo que ya sabes. Un metaanálisis de 64 estudios halló un efecto medio (g = 0,55).','Explicar, paso 3: preguntas «¿por qué?», un ejemplo tuyo y la conexión con otro tema.','Bisra et al. (2018); Dunlosky et al. (2013).'],
+['Técnica Feynman y recuerdo libre','m','Explicar un tema con palabras simples y sin mirar muestra exactamente dónde están tus vacíos. Combina recuperación y autoexplicación.','Explicar: escribes todo lo que recuerdas y lo comparas con los puntos clave; lo que faltó queda marcado en rojo.','Se apoya en la evidencia de recuperación y autoexplicación.'],
+['Pre-test','m','Intentar responder antes de estudiar un tema, aunque falles, mejora lo que aprendes después, porque ya sabes qué buscar.','En Aprender, cada tema nuevo te ofrece 3 preguntas antes de leer.','Kornell, Hays y Bjork (2009); Richland, Kornell y Kao (2009).'],
+['Palabras + imágenes y ejemplos resueltos','m','Ver un concepto en un diagrama además de leerlo, y seguir problemas resueltos paso a paso, ayuda sobre todo cuando el tema es nuevo.','Laboratorios paso a paso; cada tema con laboratorio tiene el botón «Verlo en el laboratorio».','Paivio; Mayer; Sweller (efecto del ejemplo resuelto).'],
+['Saber lo que sabes (metacognición)','m','Casi todos creemos saber más de lo que sabemos. Predecir tu nota y compararla te dice si necesitas más práctica.','Antes del simulacro escribes la nota que esperas; al final la app compara.','Dunlosky et al. (2013).'],
+['Descansos programados (Pomodoro)','m','Bloques de foco con descansos fijos mejoraron el ánimo y la eficiencia frente a descansos libres en un estudio con universitarios; la evidencia sobre el 25/5 exacto es limitada.','Botón Pomodoro arriba: 25 min de foco y 5 de descanso, con aviso sonoro.','Biwer et al. (2023), British Journal of Educational Psychology.'],
+['Anclas de contexto: olor o chicle','m','Un olor distintivo presente al estudiar y al recordar puede ayudar a evocar. El efecto existe pero es modesto y no reemplaza la práctica.','El ancla sensorial de cada tema y el consejo de usar el mismo aroma el día del examen.','Herz (1997), Memory & Cognition.'],
+['Releer, subrayar y resumir sin autoevaluarte','b','Se sienten productivos pero aportan poco. Úsalos solo como paso previo a recuperar.','Por eso Aprender termina enviándote a Explicar y Practicar, no a releer.','Dunlosky et al. (2013).'],
+['Estudiar según tu «estilo» (visual, auditivo…)','b','No hay evidencia de que adaptar la enseñanza a tu estilo preferido mejore el aprendizaje. Los 5 sentidos de la app no son por eso: hacen el material más memorable y variado para cualquiera.','Voz, colores y laboratorios son complementos; el núcleo es recuperar y espaciar.','Pashler et al. (2008), Psychological Science in the Public Interest.']];
+const WEEK=['Desde hoy: sigue el plan de Hoy y deja que las fichas vuelvan solas cuando toca.','Dos días antes: Práctica con «Todos los temas» del curso (intercalada).','Un día antes: Simulacro con reloj, corrige cada error en Aprender y duerme temprano.','Día del examen: 15 minutos de fichas, nada nuevo. Si estudiaste con un aroma o chicle, llévalo.','En el examen: lee todo primero, empieza por lo que dominas y vuelve a las difíciles al final.'];
+function methods(v){v.innerHTML=`<article class="sheet"><h2>La ciencia detrás de tu repaso</h2><p class="lead">En resumen: <b>recupera</b> en vez de releer, <b>espacia</b> en vez de estudiar todo la noche anterior, <b>mezcla</b> temas, <b>explica el porqué</b> y <b>duerme</b>. Lo demás es complemento.</p>
+  <div class="meth">${METH.map(([t,l,w,h,s])=>`<section class="mcard"><span class="ev ${l}">${EVL[l]}</span><h3>${t}</h3><p>${w}</p><p><b>En la app:</b> ${h}</p><p class="src">${s}</p></section>`).join('')}</div>
+  <h2 class="mt">Tu rutina diaria (≈ 1 hora)</h2>${routHTML()}
+  <h2 class="mt">La semana del examen</h2><ul class="pts">${WEEK.map(x=>`<li>${x}</li>`).join('')}</ul>
+  <div class="acts"><button class="btn pri" data-m="today">Ir a Hoy</button></div></article>`}
 
 /* ======================= LABORATORIOS ======================= */
 function lab(v){const k=S.lab[S.c]||C().labs[0];({bst:labBst,graph:labGraph,turnos:labTurnos,truth:labTruth,euclid:labEuclid,count:labCount,loop:labLoop,catwoe:labCatwoe,pe:labPe})[k](v)}
@@ -823,13 +1035,26 @@ const A={
   'podcast':()=>{if(speaking)return hush();const c=C();let parts=[],labels=[];c.T.forEach(T=>{const sp=topicSpeech(T);parts=parts.concat(sp);labels=labels.concat(sp.map(()=>T.t))});say(parts,labels)},
   'stop':hush,
   'say-topic':()=>{const T=C().T[S.t];say(topicSpeech(T),topicSpeech(T).map(()=>T.t))},
-  'to-cards':()=>{S.m='cards';DK=null;paint()},'to-quiz':()=>{S.m='quiz';QZ=null;paint()},
+  'to-cards':()=>{delete RUNS.cards;S.m='cards';paint()},'to-quiz':()=>{delete RUNS.quiz;S.m='quiz';paint()},
+  'to-learn':()=>{S.m='learn';paint()},'to-explain':()=>{EXP={key:null};S.m='explain';paint()},
+  'to-lab':()=>{S.lab[S.c]=LABFOR[S.c+'.'+S.t];S.m='lab';paint();window.scrollTo({top:0})},
+  'lt-toggle':()=>{const k=S.c+'.'+S.t;if(S.lt[k])delete S.lt[k];else{S.lt[k]=iso(d0());mark();good()}refresh();view()},
+  'pre-go':()=>{const c=S.c,t=S.t;startRun('pre','pre|'+c+'.'+t,shuf(C().T[t].q.map((_,i)=>qItem(c,t,i))).slice(0,3));view()},
+  'run-exit':()=>{if(RUN){RUN.on=false;if(RUN.i>=RUN.items.length)delete RUNS[RUN.kind]}refresh();view();window.scrollTo({top:0})},
+  'run-new':()=>{RUN.kind==='cards'?runCards():runQuiz();view()},
+  'today-new':()=>{if(!runToday())return toast('Nada pendiente por ahora');view();window.scrollTo({top:0})},
+  'today-go':()=>{RUNS.today.on=true;view();window.scrollTo({top:0})},
+  'pomo':()=>{poToggle();if(S.m==='today')view()},
+  'fx-cmp':()=>{EXP.txt=$('#fxTxt').value;if(EXP.txt.trim().length<15)return toast('Escribe un poco más: el esfuerzo de recordar es lo que te hace aprender');EXP.got=C().T[S.t].p.map((p,i)=>covers(p,EXP.txt)?i:-1).filter(i=>i>=0);EXP.step='c';mark();tick();view()},
+  'fx-back':()=>{EXP.step='w';view()},
+  'fx-why':()=>{const X=C(),T=X.T[S.t],idx=T.p.map((_,i)=>i),miss=idx.filter(i=>!EXP.got.includes(i)),two=shuf(miss.length?miss:idx).slice(0,2),o=X.T[S.t+1]||X.T[S.t-1];EXP.pr=[...two.map(i=>'¿Por qué es así? ¿Qué pasaría si no fuera así? «'+short(T.p[i])+'»'),'Da un ejemplo real tuyo (tu casa, Huánuco, tu carrera) donde se vea este tema.',...(o?['¿Cómo se conecta con «'+o.t+'»?']:[])];EXP.step='y';view()},
+  'fx-save':()=>{const T=C().T[S.t],w=$('#fxWhy');if(w)EXP.why=w.value;const k=S.c+'.'+S.t;S.fx[k]={d:new Date().toLocaleDateString('es-PE',{day:'numeric',month:'short'}),txt:EXP.txt.slice(0,4000),why:EXP.why.slice(0,3000),got:EXP.got.length,of:T.p.length};if(!S.lt[k])S.lt[k]=iso(d0());mark();good();EXP.step='d';refresh();view()},
+  'fx-next':()=>{S.t++;EXP={key:null};paint();window.scrollTo({top:0})},
+  'ex-reset':()=>{EX=null;exam($('#view'))},
   'prev':()=>{S.t--;paint();window.scrollTo({top:0})},'next':()=>{S.t++;paint();window.scrollTo({top:0})},
-  'flip':flip,'say-card':()=>{const o=DK.list[DK.i];say(DK.flip?o.a:o.q)},
-  'deck-miss':()=>{deckFor(DK.miss);view()},'deck-new':()=>{deckFor();view()},
-  'say-q':()=>{const o=QZ.list[QZ.i];say([o.q,...o.o.map((x,k)=>'Opción '+(k+1)+': '+x)])},
-  'q-next':()=>{QZ.i++;QZ.sel=null;view()},'quiz-new':()=>{quizFor();view()},
-  'to-learn-miss':()=>{const f={};QZ.miss.forEach(t=>f[t]=(f[t]||0)+1);S.t=+Object.keys(f).sort((a,b)=>f[b]-f[a])[0];S.m='learn';paint()},
+  'flip':flip,'say-card':()=>{const o=RUN.items[RUN.i];say(RUN.flip?o.a:o.q)},
+  'say-q':()=>{const o=RUN.items[RUN.i];say([o.q,...o.o.map((x,k)=>'Opción '+(k+1)+': '+x)])},
+  'q-next':()=>{RUN.i++;RUN.sel=null;runner($('#view'))},
   'match-new':()=>{matchFor();view()},
   'ex-start':exStart,'ex-prev':()=>{EX.i--;exam($('#view'))},'ex-end':exEnd,
   'bst-ins':()=>{const xs=($('#bstIn').value.match(/-?\d+/g)||[]).map(Number);if(!xs.length)return toast('Escribe uno o más números');const added=[],dup=[];xs.forEach(x=>{if(BST.vals.includes(x))dup.push(x);else if(BST.vals.length<15){BST.vals.push(x);added.push(x)}});let path='';if(added.length){let n=bstBuild(BST.vals.slice(0,-1));const x=added[added.length-1],st=[];while(n){st.push(x<n.v?`${x} < ${n.v} → izq`:`${x} > ${n.v} → der`);n=x<n.v?n.l:n.r}path=` Camino de ${x}: ${st.join(' · ')||'es la raíz'}.`;tick()}BST.msg=(added.length?`Insertado: ${added.join(', ')}.`+path:'')+(dup.length?` ${dup.join(', ')} ya existe: el ABB no admite duplicados.`:'')+(BST.vals.length>=15?' Límite de 15 nodos.':'');BST.seq='';view()},
@@ -852,9 +1077,12 @@ const A={
   'cw-say':()=>say(cwText()),'cw-copy':()=>{try{navigator.clipboard.writeText(cwText()).then(()=>toast('Definición copiada'),()=>toast('No se pudo copiar'))}catch(e){toast('No se pudo copiar')}}
 };
 document.addEventListener('click',e=>{const b=e.target.closest('button,[data-a]');if(!b||b.disabled)return;const d=b.dataset;
-  if(d.c){if(d.c!==S.c){S.c=d.c;S.t=0;DK=QZ=MT=EX=null;hush()}paint();return}
-  if(d.m){S.m=d.m;if(d.m==='learn'&&S.t<0)S.t=0;paint();return}
-  if(d.t!==undefined){S.t=+d.t;DK=QZ=null;rail();view();if(innerWidth<860)$('#view').scrollIntoView({block:'start'});return}
+  if(d.c){if(d.c!==S.c){S.c=d.c;S.t=0;MT=EX=null;hush()}if(GEN[S.m])S.m='learn';paint();return}
+  if(d.m){S.m=d.m;if((d.m==='learn'||d.m==='explain')&&S.t<0)S.t=0;paint();window.scrollTo({top:0});return}
+  if(d.go){const [c,m,t]=d.go.split('|');if(c!==S.c){MT=EX=null;hush()}S.c=c;S.m=m;if(t!==undefined)S.t=+t;paint();window.scrollTo({top:0});return}
+  if(d.pt){const [off,c,id]=d.pt.split('|');if(id[0]==='t'){const k=c+'.'+id.slice(1);if(S.lt[k])delete S.lt[k];else S.lt[k]=iso(d0())}else{const k=iso(dayAt(+off).getTime())+'|'+c+'|'+id;if(S.done[k])delete S.done[k];else S.done[k]=1}mark();tick();refresh();view();return}
+  if(d.fk!==undefined){const i=+d.fk,g=EXP.got;EXP.got=g.includes(i)?g.filter(x=>x!==i):[...g,i];tick();view();return}
+  if(d.t!==undefined){S.t=+d.t;rail();view();if(innerWidth<860)$('#view').scrollIntoView({block:'start'});return}
   if(d.lab){S.lab[S.c]=d.lab;rail();view();return}
   if(d.r!==undefined)return rate(+d.r);
   if(d.o!==undefined)return answer(+d.o);
@@ -867,9 +1095,12 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,[data-a]'
   if(d.lp!==undefined){const p=LPS[+d.lp];LP={v:[...p.v],s:[...p.s]};view();return}
   if(d.a&&A[d.a])A[d.a]();
 });
-document.addEventListener('change',e=>{const t=e.target;if(t.id==='gSel'){G.g=t.value;G.s='A';gSteps();view()}else if(t.id==='gStart'){G.s=t.value;gSteps();view()}else if(t.id==='snd'||t.id==='vib'){S[t.id]=t.checked;save()}});
+document.addEventListener('change',e=>{const t=e.target;if(t.id==='gSel'){G.g=t.value;G.s='A';gSteps();view()}else if(t.id==='gStart'){G.s=t.value;gSteps();view()}else if(t.id==='snd'||t.id==='vib'){S[t.id]=t.checked;save()}else if(t.dataset.ex){if(t.value)S.exam[t.dataset.ex]=t.value;else delete S.exam[t.dataset.ex];refresh();view()}});
 document.addEventListener('input',e=>{const t=e.target,d=t.dataset;
   if(t.id==='rate'){S.rate=+t.value;save();return}
+  if(t.id==='typed'){if(RUN)RUN.typed=t.value;return}
+  if(t.id==='fxTxt'){EXP.txt=t.value;return}
+  if(t.id==='fxWhy'){EXP.why=t.value;return}
   if(t.id==='ttIn'){TT=t.value;const pos=t.selectionStart;labTruth($('#view'));const n=$('#ttIn');n.focus();n.setSelectionRange(pos,pos);return}
   if(t.id==='euA'||t.id==='euB'||t.id==='ceT'||t.id==='ceK'){EU[{euA:'a',euB:'b',ceT:'txt',ceK:'k'}[t.id]]=t.value.trim?t.value.trim():t.value;const id=t.id,pos=t.selectionStart;labEuclid($('#view'));const n=$('#'+id);n.focus();try{n.setSelectionRange(pos,pos)}catch(x){}return}
   if(t.id==='ctN'||t.id==='ctR'||t.id==='ctNN'||t.id==='ctK'){CT[{ctN:'n',ctR:'r',ctNN:'N',ctK:'k'}[t.id]]=t.value;const id=t.id;labCount($('#view'));const n=$('#'+id);n.focus();return}
@@ -877,12 +1108,15 @@ document.addEventListener('input',e=>{const t=e.target,d=t.dataset;
   if(d.cw){CW[d.cw]=t.value;$('#cwOut').textContent=cwText();return}
   if(d.pe){PE[d.pe]=t.value;const k=d.pe;labPe($('#view'));const n=document.querySelector(`[data-pe="${k}"]`);n.focus();return}
 });
-document.addEventListener('keydown',e=>{if(e.target.matches('input,select,textarea')||e.ctrlKey||e.metaKey||e.altKey)return;const btn=e.target.matches('button');
-  if(S.m==='cards'&&DK&&DK.i<DK.list.length){if((e.key===' '||e.key==='Enter')&&!btn){e.preventDefault();flip()}else if(DK.flip&&'123'.includes(e.key)&&e.key.length===1)rate(+e.key-1)}
-  else if(S.m==='quiz'&&QZ&&QZ.i<QZ.list.length){const o=QZ.list[QZ.i];if(QZ.sel===null&&/^[1-4]$/.test(e.key)&&+e.key<=o.o.length)answer(+e.key-1);else if(QZ.sel!==null&&e.key==='Enter'&&!btn)A['q-next']()}
+document.addEventListener('keydown',e=>{const tg=e.target;if(e.ctrlKey||e.metaKey||e.altKey)return;
+  if(tg.id==='typed'&&e.key==='Enter'){e.preventDefault();flip();return}
+  if(tg.matches('input,select,textarea'))return;const btn=tg.matches('button'),R=ACTIVE;
+  if(R&&R.i<R.items.length){const o=R.items[R.i];
+    if(o.k==='c'){if((e.key===' '||e.key==='Enter')&&!btn){e.preventDefault();flip()}else if(R.flip&&/^[123]$/.test(e.key))rate(+e.key-1)}
+    else if(R.sel===null&&/^[1-4]$/.test(e.key)&&+e.key<=o.o.length)answer(+e.key-1);else if(R.sel!==null&&e.key==='Enter'&&!btn)A['q-next']()}
   else if(S.m==='exam'&&EX&&!EX.done&&/^[1-4]$/.test(e.key))exAns(+e.key-1)});
 $('#senses').addEventListener('toggle',()=>$('#spanel').style.display=$('#senses').open?'grid':'none');
-paint();
+poTick();paint();
 }
 </script>
 </body>
